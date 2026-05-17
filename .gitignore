@@ -1,0 +1,49 @@
+# Environment
+.env
+.env.local
+.env.*.local
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Data
+data/sample_db/*.db
+data/chroma_db/
+*.sqlite
+*.sqlite3
+
+# Coverage and test reports
+htmlcov/
+coverage.xml
+.coverage
+
+# Local uploads and generated exports
+uploads/
+exports/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (frontend)
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Docker
+*.log
